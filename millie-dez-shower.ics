@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Millie and Dez Baby Shower//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:millie-dez-baby-shower-20261231@example.invalid
+DTSTAMP:20261125T000000Z
+DTSTART:20261231T170000Z
+DTEND:20261231T200000Z
+SUMMARY:Millie & Dez's Baby Shower — Everyone Is Welcome
+DESCRIPTION:New Year's Eve celebration for baby girl. RSVP by text to (706) 512-2478 for the surprise location. Please keep it a secret from Millie and Dez.
+END:VEVENT
+END:VCALENDAR
